@@ -1,0 +1,35 @@
+RELAY 4 / 1.0 — independent Windows front end for Fallout 4 (Steam)
+
+The launcher, preset selection and hardware-independent setup checks are separate
+from F4Multiplayer. No game assets, Steam binaries, F4SE or Address Library are
+redistributed. The launcher is unsigned. Test coverage: Windows executable
+under Wine, simulated file versions and Address Library header, installation,
+conflict handling and configuration tests. No live game or Steam session test.
+
+F4Multiplayer by Jolley71717 and contributors, 0.33.0, GPL-3.0.
+The files under Mod/ are byte-for-byte copies of the F4SE and Interface
+directories of the upstream release. INSTALL.md and LICENSE are from that
+release. See LICENSE and EXCEPTIONS. This is not an upstream release of Relay 4
+or an official product of Bethesda, Valve or the F4Multiplayer developers.
+
+https://github.com/Jolley71717/F4Multiplayer/releases/tag/v0.33.0
+https://github.com/Jolley71717/F4Multiplayer/releases/download/v0.33.0/F4Multiplayer-0.33.0-nexus.zip
+SHA-256 (upstream archive): f00c810954fa04c35699fb86a343d9d49b9e624814b4dfec44c0af26d54c7fdb
+SHA-256 (F4Multiplayer.dll): 3a1463e55198b3083973e8be11dbb168a89d523b5497f548ef23eccb3b610d32
+
+Corresponding source in Info/Source, including the build scripts and licenses.
+Extract F4Multiplayer-v0.33.0.zip, then extract commonlibf4.zip into
+F4Multiplayer/lib and commonlib-shared.zip into F4Multiplayer/lib/commonlibf4/lib.
+Use the build directions in the source README.md. ENet and spdlog are resolved
+by xmake; the pinned source archives are included for convenience.
+
+https://github.com/Jolley71717/F4Multiplayer/tree/88b222ad94d63ce02b1b731fe3f84f65dec2c8b4
+https://github.com/libxse/commonlibf4/tree/5bf0ee911e9a4218638617271940cc4103a52e97
+https://github.com/libxse/commonlib-shared/tree/29fbdb0e2dc548c9ab22f6964981d75090dc9094
+https://github.com/lsalzman/enet/tree/v1.3.18
+https://github.com/gabime/spdlog/tree/v1.16.0
+
+Relay 4 background: generated with the built-in imagegen tool; embedded as PNG
+resource 100 in Relay4.exe (source asset: work/launcher/ridge.png). Final prompt:
+
+Use case: stylized-concept. Asset type: original landscape illustration, full bleed 16:9 background for a cooperative post-apocalyptic PC game launcher, no typography and no user interface. Painterly, atmospheric, beautifully art-directed cinematic American retrofuturist wasteland. On the RIGHT two thirds of frame near middle height, exactly four distinct small adult travelers seen from behind in rugged salvaged coats with packs and tools walking along a cracked highway ridge toward a misty industrial skyline of ruined towers. On the far right a tall spindly lattice radio tower with a few dangling wires, a tiny ruby beacon, and a distant torn elevated highway. A luminous large pale gold setting sun, dusty ochre cloud banks, warm sunset backlighting and hazy cool turquoise receding silhouettes; deep petrol-blue slate black silhouettes in the foreground with hints of rust. Bold, premium vintage sci-fi paperback cover gouache brushwork, fine worn screen-print grain, dramatic scale, lived-in texture. Composition: leave the LEFT 43 percent as very dark deep blue-green soft atmospheric negative space with almost no feature, like a huge shadow of a ruined structure, for overlaid controls. The four people and the sun must be well to the right of center and well clear of all edges; keep lower 20 percent dark, subdued. One continuous image edge to edge. No text, no logo, no titles or markings, no recognizable game characters, no power armor, no mascot, no specific existing game assets, no border.
